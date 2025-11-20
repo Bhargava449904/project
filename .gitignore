@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Environment files
+.env
+*.env
+
+# Django stuff
+db.sqlite3
+media/
+staticfiles/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# IDE / OS junk
+.vscode/
+.DS_Store
+Thumbs.db
